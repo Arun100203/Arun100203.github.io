@@ -1,0 +1,22 @@
+@font-face{font-family:"Monument Extended";src:url("/fonts/MonumentExtended-Regular.otf") format("opentype");font-weight:400 500;font-display:swap}
+@font-face{font-family:"Monument Extended";src:url("/fonts/MonumentExtended-Ultrabold.otf") format("opentype");font-weight:600 900;font-display:swap}
+@font-face{font-family:"Noto Sans Tamil";src:url("/fonts/NotoSansTamil-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Noto Sans Tamil";src:url("/fonts/NotoSansTamil-Bold.ttf") format("truetype");font-weight:600 900;font-display:swap}
+html[lang="ta"]{--display:"Noto Sans Tamil",sans-serif;--body:"Noto Sans Tamil",sans-serif}
+html[lang="ta"] :is(h1,h2,h3,p,a,button,span,b,small,summary){font-family:"Noto Sans Tamil",sans-serif;letter-spacing:normal;text-transform:none}
+html[lang="ta"] :is(.mega,.l2,.planet-copy .kicker,.dramatic h2){line-height:1.35}
+html[lang="ta"] .cta-text{font-size:clamp(2.5rem,7vw,8rem)}
+html[lang="ta"] .rail{gap:clamp(5px,1vh,12px)}
+html[lang="ta"] .rail a{font-size:clamp(9px,.85vw,13px)}
+html[lang="ta"] .load-tag .ch,html[lang="ta"] .cta-text .ch{display:inline-block}
+html[lang="ta"] .load-tag,html[lang="ta"] .cta-text{letter-spacing:normal}
+:focus-visible{outline:2px solid #a8e4e5;outline-offset:4px}
+/* Keep résumé copy legible against bright clouds and water. */
+#copy .block :is(h1,h2,p){text-shadow:0 2px 12px rgba(0,0,0,.65),0 1px 3px rgba(0,0,0,.4)}
+/* Preserve Tamil grapheme clusters and their vowel marks during reveals. */
+html[lang="ta"] :is(.w,.w>span,.ch){overflow:visible}
+html[lang="ta"] .load-tag,html[lang="ta"] .cta-text{line-height:1.55}
+html[lang="ta"] .block :is(h1,h2,p){line-height:1.55}
+
+html[lang="ta"] .cta-big{max-width:92vw;text-align:center}
+html[lang="ta"] .cta-text{font-size:clamp(1.5rem,5.6vw,6rem);white-space:normal;line-height:1.5}
